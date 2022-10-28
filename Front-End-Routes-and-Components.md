@@ -1,0 +1,20 @@
+## Frontend Routes
++ `/`
+  + `Splash`
++ `/account/login`
+  + `LoginForm`
++ `/account/signup`
+  + `SignupForm`
++ `/account`
+  + `UserInfo`
++ `/products/:category`
+  + `ProductIndex`
+  + `ProductIndexItem`
++ `/products/:productId`
+  + `ProductShow`
+  + `RecommendedProductIndex`
+    + `RecommendedProductIndexItem`
+  + `ReviewsIndex`
+  + `ReviewsForm`
++ `/cart`
+  + `CartIndex`
