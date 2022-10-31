@@ -25,6 +25,7 @@
 | `description`                       | string    | not null                  |
 | `colours`                           | array     | not null                  |
 | `sizes`                             | array     | not null                  |
+| `featured_product`                  | boolean   | not null                  |
 | `created_at`                        | datetime  | not null                  |
 | `updated_at`                        | datetime  | not null                  |
 * indexed on `name`
