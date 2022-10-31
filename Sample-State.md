@@ -22,6 +22,7 @@
         description: "The lululemon Align™ collection, powered by Nulu™ fabric, is so weightless and buttery soft, all you feel is your practice.",
         colours: ["Poolside", "Green Foliage", "White", "Black"],
         sizes: ["0", "2", "4", "6", "8", "10", "12", "14", "16", "18", "20"],
+        featuredProduct: true,
         imageUrl: "image1.png"
       }
       2: {
@@ -34,6 +35,7 @@
         description: "The abrasion-resistant fabric on these versatile joggers can handle burpees and backpacking.",
         colours: ["Black", "Cassis", "Graphite Grey"],
         sizes: ["XS", "S", "M", "L", "XL", "XXL"],
+        featuredProduct: true,
         imageUrl: "image2.png"
       }
     },
