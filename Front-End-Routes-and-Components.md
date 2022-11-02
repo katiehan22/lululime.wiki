@@ -10,7 +10,7 @@
 + `/products/:category`
   + `ProductIndex`
   + `ProductIndexItem`
-+ `/products/:productId`
++ `/productdetail/:productId`
   + `ProductShow`
   + `RecommendedProductIndex`
     + `RecommendedProductIndexItem`
